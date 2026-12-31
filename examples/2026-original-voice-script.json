@@ -1,0 +1,455 @@
+[
+  {
+    "name": "评选视角",
+    "role": "intro",
+    "start": 51,
+    "end": 55.65,
+    "text": "我们根据公开资料，选出十四个年度奖项。"
+  },
+  {
+    "name": "01 · 年度国产模型标杆奖｜奖名",
+    "role": "title",
+    "start": 59,
+    "end": 62.848,
+    "text": "年度国产模型标杆奖"
+  },
+  {
+    "name": "01 · 年度国产模型标杆奖｜揭晓",
+    "role": "winner",
+    "start": 73.02,
+    "end": 77.05,
+    "text": "获奖者，Kimi K3.1 Pro。"
+  },
+  {
+    "name": "01 · 年度国产模型标杆奖｜理由",
+    "role": "reason",
+    "start": 78.22,
+    "end": 91.75,
+    "text": "这座机场是用代码搭出来的。Kimi K3.1 Pro 在 AA 开放权重模型中以 43 分领跑。"
+  },
+  {
+    "name": "02 · 年度最佳进步奖｜奖名",
+    "role": "title",
+    "start": 93,
+    "end": 96.683,
+    "text": "年度最佳进步奖"
+  },
+  {
+    "name": "02 · 年度最佳进步奖｜揭晓",
+    "role": "winner",
+    "start": 107.56,
+    "end": 111.9,
+    "text": "获奖者，Gemini。"
+  },
+  {
+    "name": "02 · 年度最佳进步奖｜理由",
+    "role": "reason",
+    "start": 113.16,
+    "end": 127.75,
+    "text": "从年中的三点五 Flash，到年底的四代 Neon。同为 High 思考档，终端任务评测从百分之六点六提升到六十三点六，进步五十七个百分点。谷歌跻身全球第一梯队。"
+  },
+  {
+    "name": "03 · 年度全能突破奖｜奖名",
+    "role": "title",
+    "start": 129,
+    "end": 130.958,
+    "text": "年度全能突破奖"
+  },
+  {
+    "name": "03 · 年度全能突破奖｜揭晓",
+    "role": "winner",
+    "start": 142.64,
+    "end": 147.6,
+    "text": "获奖者，MiniMax。"
+  },
+  {
+    "name": "03 · 年度全能突破奖｜理由",
+    "role": "reason",
+    "start": 149.04,
+    "end": 165.75,
+    "text": "H3 开放权重百天，衍生出一千四百七十二个模型，累计下载超过一点四八亿次，微调与加速生态迅速壮大。年底 M4 的 HLE Diamond 成绩从百分之十六升至四十三点七，实现双线突破。"
+  },
+  {
+    "name": "04 · 年度开源生态奖｜奖名",
+    "role": "title",
+    "start": 167,
+    "end": 169.744,
+    "text": "年度开源生态奖"
+  },
+  {
+    "name": "04 · 年度开源生态奖｜揭晓",
+    "role": "winner",
+    "start": 180.48,
+    "end": 184.2,
+    "text": "获奖者，千问 家族。",
+    "caption_text": "获奖者，Qwen 家族。"
+  },
+  {
+    "name": "04 · 年度开源生态奖｜理由",
+    "role": "reason",
+    "start": 185.28,
+    "end": 197.75,
+    "text": "一个千问，千千万万个千问。据 Hugging Face 统计，今年前七个月，千问衍生仓库日均新增约 180 到 210 个。"
+  },
+  {
+    "name": "05 · 年度最佳中小模型奖｜奖名",
+    "role": "title",
+    "start": 199,
+    "end": 201.311,
+    "text": "年度最佳中小模型奖"
+  },
+  {
+    "name": "05 · 年度最佳中小模型奖｜揭晓",
+    "role": "winner",
+    "start": 214.48,
+    "end": 218.2,
+    "text": "获奖者，千问。",
+    "caption_text": "获奖者，Qwen。"
+  },
+  {
+    "name": "05 · 年度最佳中小模型奖｜理由",
+    "role": "reason",
+    "start": 218.46,
+    "end": 231.75,
+    "text": "千问三点六二十七 B，以及千问四三十五 B A 三 B，在相对紧凑的模型规模下兼顾图像理解、编程和智能体能力，让个人开发者有更多部署选择。"
+  },
+  {
+    "name": "06 · 年度架构创新奖｜奖名",
+    "role": "title",
+    "start": 233,
+    "end": 236.543,
+    "text": "年度架构创新奖"
+  },
+  {
+    "name": "06 · 年度架构创新奖｜揭晓",
+    "role": "winner",
+    "start": 250.48,
+    "end": 254.2,
+    "text": "获奖者，GLM-5.4。"
+  },
+  {
+    "name": "06 · 年度架构创新奖｜理由",
+    "role": "reason",
+    "start": 255.28,
+    "end": 267.75,
+    "text": "同一组网络层，反复参与计算。十二月，智谱还开放了权重，让更多人能亲手研究这套架构。"
+  },
+  {
+    "name": "07 · 年度开源技术贡献奖｜奖名",
+    "role": "title",
+    "start": 269,
+    "end": 271.391,
+    "text": "年度开源技术贡献奖"
+  },
+  {
+    "name": "07 · 年度开源技术贡献奖｜揭晓",
+    "role": "winner",
+    "start": 282.48,
+    "end": 286.2,
+    "text": "获奖者，DeepSeek。"
+  },
+  {
+    "name": "07 · 年度开源技术贡献奖｜理由",
+    "role": "reason",
+    "start": 287.28,
+    "end": 299.75,
+    "text": "拿到权重可以部署，读技术报告能看懂它怎样压缩缓存。再加上开放的推理框架，开发者能接着研究，也能动手改进。"
+  },
+  {
+    "name": "08 · 年度现象级 AI 产品奖｜奖名",
+    "role": "title",
+    "start": 303,
+    "end": 305.675,
+    "text": "年度现象级 AI 产品奖"
+  },
+  {
+    "name": "08 · 年度现象级 AI 产品奖｜揭晓",
+    "role": "winner",
+    "start": 316.48,
+    "end": 320.2,
+    "text": "获奖者，DeepSeek。"
+  },
+  {
+    "name": "08 · 年度现象级 AI 产品奖｜理由",
+    "role": "reason",
+    "start": 320.48,
+    "end": 333.75,
+    "text": "深度求索让高质量的人工智能更容易负担。一年里，模型和工具不断更新，让人工智能从尝鲜走进日常工作、学习与开发。它的意义，更在于普及。"
+  },
+  {
+    "name": "09 · 年度最佳个人 AI 助理奖｜奖名",
+    "role": "title",
+    "start": 335,
+    "end": 337.479,
+    "text": "年度最佳个人 AI 助理奖"
+  },
+  {
+    "name": "09 · 年度最佳个人 AI 助理奖｜揭晓",
+    "role": "winner",
+    "start": 348.48,
+    "end": 352.2,
+    "text": "获奖者，Meta Muse。"
+  },
+  {
+    "name": "09 · 年度最佳个人 AI 助理奖｜理由",
+    "role": "reason",
+    "start": 353.28,
+    "end": 365.75,
+    "text": "Muse 不止是聊天。它可以跨应用完成任务，在你关闭应用后依然继续工作，需要决定时回来询问。这是个人智能体的新体验。"
+  },
+  {
+    "name": "10 · 年度最佳 AI 编程工具奖｜奖名",
+    "role": "title",
+    "start": 367,
+    "end": 371.286,
+    "text": "年度最佳 AI 编程工具奖"
+  },
+  {
+    "name": "10 · 年度最佳 AI 编程工具奖｜揭晓",
+    "role": "winner",
+    "start": 383.56,
+    "end": 387.9,
+    "text": "获奖者，Claude Code。"
+  },
+  {
+    "name": "10 · 年度最佳 AI 编程工具奖｜理由",
+    "role": "reason",
+    "start": 389.16,
+    "end": 403.75,
+    "text": "二零二六 Stack Overflow 开发者调查中，百分之六十五点五的受访者使用过 Claude Code。Skill、MCP、Hooks 与多智能体协作，让编程进入智能体工程时代。"
+  },
+  {
+    "name": "11 · 年度 AI 生态引领奖｜奖名",
+    "role": "title",
+    "start": 405,
+    "end": 408.473,
+    "text": "年度 AI 生态引领奖"
+  },
+  {
+    "name": "11 · 年度 AI 生态引领奖｜揭晓",
+    "role": "winner",
+    "start": 420.48,
+    "end": 424.2,
+    "text": "获奖者，OpenAI。"
+  },
+  {
+    "name": "11 · 年度 AI 生态引领奖｜理由",
+    "role": "reason",
+    "start": 425.28,
+    "end": 437.75,
+    "text": "从 GPT 到 ChatGPT，再到 Codex、Work 和 Dot，OpenAI 把模型、工具、生产力应用与个人智能体连接起来。从回答问题，到完成真正的工作。"
+  },
+  {
+    "name": "12 · 年度最佳视频生成模型奖｜奖名",
+    "role": "title",
+    "start": 441,
+    "end": 444.802,
+    "text": "年度最佳视频生成模型奖"
+  },
+  {
+    "name": "12 · 年度最佳视频生成模型奖｜揭晓",
+    "role": "winner",
+    "start": 459.02,
+    "end": 463.05,
+    "text": "获奖者，Seedance。"
+  },
+  {
+    "name": "12 · 年度最佳视频生成模型奖｜理由",
+    "role": "reason",
+    "start": 464.22,
+    "end": 477.75,
+    "text": "起跑、摆腿、射门，一气呵成。Seedance 二点五到二点六，沿着动作保持、多模态参考和场景编辑持续前进，让 AI 视频走向专业化创作。"
+  },
+  {
+    "name": "13 · 年度最佳图像生成模型奖｜奖名",
+    "role": "title",
+    "start": 479,
+    "end": 483.58,
+    "text": "年度最佳图像生成模型奖"
+  },
+  {
+    "name": "13 · 年度最佳图像生成模型奖｜揭晓",
+    "role": "winner",
+    "start": 499.56,
+    "end": 503.9,
+    "text": "获奖者，Nano Banana 3。"
+  },
+  {
+    "name": "13 · 年度最佳图像生成模型奖｜理由",
+    "role": "reason",
+    "start": 505.16,
+    "end": 519.75,
+    "text": "Nano Banana 三，让图像从一次性生成变成可持续编辑的素材。精细的局部修改、真实透明背景和可编辑图层，为设计和商业创作打开更多可能。"
+  },
+  {
+    "name": "14 · 年度最佳大模型奖｜奖名",
+    "role": "final",
+    "start": 523,
+    "end": 526.857,
+    "text": "年度最佳大模型奖"
+  },
+  {
+    "name": "14 · 年度最佳大模型奖｜揭晓",
+    "role": "winner",
+    "start": 538.884,
+    "end": 544.138,
+    "text": "Claude。"
+  },
+  {
+    "name": "14 · 年度最佳大模型奖｜理由",
+    "role": "reason",
+    "start": 545.819,
+    "end": 569.24,
+    "text": "先找出三条走遍网格的回路，再从空文件夹搭出一个能启动的操作系统。它算过黑洞物理，也让机械臂拿起笔，画下一个机器人。"
+  },
+  {
+    "name": "14 · 年度最佳大模型奖｜最终结论",
+    "role": "final",
+    "start": 569.24,
+    "end": 577.78,
+    "text": "十二月二十一日，新的冠军出现了。超越自家前辈、以六十五分登顶的，是克劳德 Opus 五点六。"
+  },
+  {
+    "name": "闭幕｜十四项荣誉",
+    "role": "close",
+    "start": 578.22,
+    "end": 580.95,
+    "text": "十四项荣誉，见证这一年。"
+  },
+  {
+    "name": "闭幕｜致敬与感谢",
+    "role": "close",
+    "start": 593.1,
+    "end": 598.9,
+    "text": "致敬每一次突破。谢谢每一位把想法变成现实的人。"
+  },
+  {
+    "name": "闭幕｜2027再见",
+    "role": "close",
+    "start": 599.3,
+    "end": 603.9,
+    "text": "智能的进化仍在继续。二〇二七年再见。"
+  },
+  {
+    "name": "开场｜欢迎词",
+    "role": "welcome",
+    "start": 44.65,
+    "end": 50.05,
+    "text": "欢迎来到2026年AI大模型年度颁奖盛典。"
+  },
+  {
+    "name": "01 · 年度国产模型标杆奖｜提名",
+    "role": "nominees",
+    "start": 62.968,
+    "end": 70.09,
+    "text": "获得提名的有：DeepSeek、千问、GLM、MiniMax。",
+    "caption_text": "获得提名的有：DeepSeek、Qwen、GLM、MiniMax。"
+  },
+  {
+    "name": "02 · 年度最佳进步奖｜提名",
+    "role": "nominees",
+    "start": 96.803,
+    "end": 104.42,
+    "text": "获得提名的有：Kimi、MiniMax、GLM、腾讯混元。"
+  },
+  {
+    "name": "03 · 年度全能突破奖｜提名",
+    "role": "nominees",
+    "start": 131.078,
+    "end": 139.08,
+    "text": "获得提名的有：Google、字节跳动、阿里巴巴、OpenAI。"
+  },
+  {
+    "name": "04 · 年度开源生态奖｜提名",
+    "role": "nominees",
+    "start": 169.864,
+    "end": 177.76,
+    "text": "获得提名的有：DeepSeek、Gemma、Llama、GLM。",
+    "caption_text": "获得提名的有：DeepSeek、Gemma、Llama、GLM。"
+  },
+  {
+    "name": "05 · 年度最佳中小模型奖｜提名",
+    "role": "nominees",
+    "start": 201.431,
+    "end": 211.76,
+    "text": "获得提名的有：Gemma 4、Muse Glimmer 1.5、Nemotron 3 Nano Omni、MiniCPM-o 5.5。",
+    "caption_text": "获得提名的有：Gemma 4、Muse Glimmer 1.5、Nemotron 3 Nano Omni、MiniCPM-o 5.5。"
+  },
+  {
+    "name": "06 · 年度架构创新奖｜提名",
+    "role": "nominees",
+    "start": 236.663,
+    "end": 247.76,
+    "text": "获得提名的有：DeepSeek V4.1、混元 Hy4.1、LLaDA 3.0、MiniMax。",
+    "caption_text": "获得提名的有：DeepSeek V4.1、混元 Hy4.1、LLaDA 3.0、MiniMax。"
+  },
+  {
+    "name": "07 · 年度开源技术贡献奖｜提名",
+    "role": "nominees",
+    "start": 271.511,
+    "end": 279.76,
+    "text": "获得提名的有：千问、GLM、MiniMax、NVIDIA。",
+    "caption_text": "获得提名的有：Qwen、GLM、MiniMax、NVIDIA。"
+  },
+  {
+    "name": "08 · 年度现象级 AI 产品奖｜提名",
+    "role": "nominees",
+    "start": 305.795,
+    "end": 313.76,
+    "text": "获得提名的有：豆包、千问、OpenClaw、ChatGPT。",
+    "caption_text": "获得提名的有：豆包、千问、OpenClaw、ChatGPT。"
+  },
+  {
+    "name": "09 · 年度最佳个人 AI 助理奖｜提名",
+    "role": "nominees",
+    "start": 337.599,
+    "end": 345.76,
+    "text": "获得提名的有：OpenAI Dot、Claude Duet、字节小豆、腾讯小元。"
+  },
+  {
+    "name": "10 · 年度最佳 AI 编程工具奖｜提名",
+    "role": "nominees",
+    "start": 371.406,
+    "end": 380.42,
+    "text": "获得提名的有：Codex、Cursor、Google Antigravity、DeepSeek Harness。",
+    "caption_text": "获得提名的有：Codex、Cursor、Google Antigravity、DeepSeek Harness。"
+  },
+  {
+    "name": "11 · 年度 AI 生态引领奖｜提名",
+    "role": "nominees",
+    "start": 408.593,
+    "end": 417.76,
+    "text": "获得提名的有：Anthropic、Google、阿里巴巴、字节跳动。",
+    "caption_text": "获得提名的有：Anthropic、Google、阿里巴巴、字节跳动。"
+  },
+  {
+    "name": "12 · 年度最佳视频生成模型奖｜提名",
+    "role": "nominees",
+    "start": 444.922,
+    "end": 456.09,
+    "text": "获得提名的有：Muse Video 2、Gemini Omni 1.2 Flash、Kling 4.0、MiniMax H3。",
+    "caption_text": "获得提名的有：Muse Video 2、Gemini Omni 1.2 Flash、Kling 4.0、MiniMax H3。"
+  },
+  {
+    "name": "13 · 年度最佳图像生成模型奖｜提名",
+    "role": "nominees",
+    "start": 483.7,
+    "end": 496.42,
+    "text": "获得提名的有：GPT-Image-2.6、Seedream 5.5、千问 Image 三点五、MAI Image 二点七预览版。",
+    "caption_text": "获得提名的有：GPT-Image-2.6、Seedream 5.5、Qwen-Image-3.5、MAI-Image-2.7 Preview。"
+  },
+  {
+    "name": "14 · 年度最佳大模型奖｜提名",
+    "role": "nominees",
+    "start": 526.977,
+    "end": 535.301,
+    "text": "获得提名的有：GPT、Gemini、Kimi、DeepSeek。"
+  },
+  {
+    "name": "开场｜年度回望引子",
+    "role": "opening",
+    "start": 2.4,
+    "end": 34.0,
+    "text": "二零二六年，人工智能从回答问题走向独立完成任务。这一年，究竟是谁定义了人工智能的进化？本次评选参考公开评测、行业影响和我的实际体验，仅代表个人观点。"
+  }
+]

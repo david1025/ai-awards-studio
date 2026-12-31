@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "event": {
+    "name": "年度荣誉盛典",
+    "english": "ANNUAL AWARDS",
+    "year": "2026",
+    "host": "YOUR STUDIO",
+    "intro": "致敬每一份努力。以下为虚构演示案例，请替换成自己的活动内容。",
+    "closing": "感谢每一份热爱，明年再见！",
+    "accent": "#d5ac6d"
+  },
+  "awards": [
+    {
+      "id": "teamwork",
+      "title": "年度最佳协作奖",
+      "winner": "星河小组",
+      "nominees": ["启航小组", "远山小组", "追光小组", "云端小组"],
+      "reason": "用持续的沟通与高质量交付，让跨部门协作更简单。",
+      "narration": "他们把复杂的问题拆解成清晰的任务，让团队协作更简单。恭喜星河小组。",
+      "reasonSeconds": 8,
+      "metrics": []
+    },
+    {
+      "id": "innovation",
+      "title": "年度创新突破奖",
+      "winner": "晨曦项目",
+      "nominees": ["风帆项目", "微光项目"],
+      "reason": "从需求到原型，从试验到落地，让创意成为真实成果。",
+      "narration": "从需求到原型，从试验到落地，让创意成为真实成果。",
+      "reasonSeconds": 8,
+      "metrics": []
+    }
+  ]
+}

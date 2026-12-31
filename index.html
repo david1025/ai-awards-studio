@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Awards Studio</title></head>
+<body>
+<header><div><strong>AI Awards Studio</strong><span> / 颁奖典礼视频工作台</span></div><div class="action"><button id="demo-team">通用示例</button><button id="demo-ai">2026 AI 年度示例</button><label class="btn">导入 JSON<input type="file" id="import" accept=".json" hidden></label><button id="save-json">导出项目 JSON</button></div></header>
+<main>
+<section class="preview">
+<div class="preview-title"><strong>实时预览</strong><span id="status" role="status">加载中</span></div>
+<canvas id="stage" width="1920" height="1080"></canvas>
+<div class="transport"><button id="play">播放</button><input type="range" id="seek" min="0" max="1" step=".01" value="0" aria-label="播放位置"><span id="time">00:00 / 00:00</span></div>
+<div class="row"><label><input id="subtitles" type="checkbox"> 画面字幕</label><button id="save-srt">下载 SRT</button><label class="btn">导入背景音乐<input id="music" type="file" hidden accept="audio/*"></label><button id="remove-music">移除音乐</button><span id="music-name" class="muted">未导入，默认静音</span></div>
+<div class="card"><h2>导出视频</h2><div class="row"><select id="format"><option value="mp4">MP4 / H.264</option><option value="webm">WebM</option></select><select id="fps"><option value="60">60 FPS</option><option value="30">30 FPS</option></select><select id="scope"><option value="all">整场盛典</option><option value="cue">当前片段</option><option value="test">当前片段前 2 秒测试</option></select><button id="export" class="primary">导出 1080P 视频</button><button id="cancel" disabled>取消</button></div><progress id="progress" max="1" value="0"></progress><p class="muted" id="export-status">逐帧编码；长视频直接保存到磁盘。没有音频时导出静音视频。</p></div>
+<div class="card"><h2>节目时间轴 · 原速旁白</h2><div id="timeline"></div></div>
+</section>
+<aside>
+<div class="card"><h2>01 · 活动配置</h2><div class="form">
+<label>活动名称<input id="event-name"></label><label>英文副标题<input id="event-english"></label><label>主办方<input id="event-host"></label><label>年份<input id="event-year"></label><label>主题色<input id="event-accent" type="color"></label><label>评选说明<textarea id="event-intro" rows="3"></textarea></label><label>片尾文案<input id="event-closing"></label><button class="primary" id="save-event">应用活动设置</button></div></div>
+<div class="card"><h2>02 · 奖项 <span id="count"></span></h2><select id="award-list" size="4" aria-label="奖项列表"></select><div class="row"><button id="add-award">添加</button><button id="delete-award">删除</button><button id="up-award">上移</button><button id="down-award">下移</button></div><div class="form">
+<label>奖项名称<input id="award-title"></label><label>获奖者<input id="award-winner"></label><label>其他提名（每行一个，最多4个）<textarea id="award-nominees" rows="4"></textarea></label><label>获奖理由（画面）<textarea id="award-reason" rows="3"></textarea></label><label>获奖理由（旁白）<textarea id="award-narration" rows="4"></textarea></label><label>理由基础秒数<input type="number" id="award-seconds" min="3" max="90"></label><label>指标（每行 值 | 说明，最多3项）<textarea id="award-metrics" rows="3"></textarea></label>
+<div class="row"><label class="btn">上传奖项 Logo<input type="file" id="logo" hidden accept="image/png,image/jpeg,image/webp"></label><button id="remove-logo">移除</button></div><button class="primary" id="save-award">应用奖项设置</button></div></div>
+<div class="card"><h2>03 · 旁白录音 / 试听</h2><label>选择片段<select id="cue-list"></select></label><label>旁白稿（可调整发音）<textarea id="cue-text" class="cue-text" rows="4"></textarea></label><label>字幕稿（可与旁白不同）<textarea id="cue-caption" rows="3"></textarea></label><button id="save-cue">保存旁白与字幕</button><p id="voice-state" class="muted">未导入</p><div class="row"><label class="btn">导入旁白<input type="file" id="voice-file" hidden accept="audio/*"></label><button id="voice-preview">试听</button><button id="voice-download">下载原始录音</button><button id="voice-remove">移除</button></div>
+<details><summary>火山方舟在线配音（可选）</summary><p class="muted">启动本地配音服务后使用。仅向方舟发送所选稿件与本次密钥，可能计费，密钥不会写入文件或浏览器存储。</p><label>ARK API Key<input id="api-key" type="password" autocomplete="off"></label><label>音色<select id="voice-style"><option value="zh_male_m191_uranus_bigtts">云舟 2.0</option><option value="zh_male_ruyayichen_uranus_bigtts">儒雅逸辰 2.0</option><option value="zh_male_ruyaqingnian_uranus_bigtts">儒雅青年</option></select></label><button id="voice-generate">生成当前段（需确认计费）</button></details>
+<p class="muted">音频、Logo 保存在本浏览器的本地缓存，刷新后恢复。项目 JSON 只保存文字和配置；换电脑前请单独下载录音并保留原始素材。切换示例会清空当前本地素材。</p></div>
+</aside>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body></html>

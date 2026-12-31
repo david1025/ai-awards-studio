@@ -25,7 +25,10 @@ try{
  await page.locator('#award-title').fill('新增验收奖');await page.locator('#award-winner').fill('测试获奖者');await page.locator('#award-reason').fill('测试配置的真实渲染。');await page.locator('#save-award').click();
  await page.locator('#up-award').click();assert.match(await page.locator('#award-list option').nth(1).textContent(),/新增验收奖/);
  await page.locator('#delete-award').click();assert.match(await page.locator('#count').textContent(),/2 项/);
- await page.locator('#demo-ai').click();assert.match(await page.locator('#count').textContent(),/14 项/);
+ await page.locator('#demo-ai').click();
+ // Demo switch awaits clearing IndexedDB, so wait for the actual rendered result.
+ await page.waitForFunction(()=>document.querySelector('#count').textContent==='14 项');
+ assert.match(await page.locator('#count').textContent(),/14 项/);
  await page.locator('#cue-list').selectOption('a08:winner');assert.match(await page.locator('#cue-text').inputValue(),/千问/);
  assert.match(await page.locator('#cue-caption').inputValue(),/Qwen/);
  await page.locator('#cue-list').selectOption('a19:nominees');
@@ -43,7 +46,9 @@ try{
  await page.locator('#scope').selectOption('test');await page.locator('#format').selectOption(process.env.TEST_FORMAT||'mp4');
  const dl=page.waitForEvent('download',{timeout:150000});await page.locator('#export').click();
  const video=await dl;const target='artifacts/export-test.'+(process.env.TEST_FORMAT||'mp4');await video.saveAs(target);
- assert.ok((await readFile(target)).length>10000);assert.match(await page.locator('#export-status').textContent(),/120 帧/);
+ assert.ok((await readFile(target)).length>10000);
+ await page.waitForFunction(()=>document.querySelector('#export-status').textContent.includes('120 帧'));
+ assert.match(await page.locator('#export-status').textContent(),/120 帧/);
  const jsonDL=page.waitForEvent('download');await page.locator('#save-json').click();const jsonFile=await jsonDL;await jsonFile.saveAs('artifacts/project-test.json');assert.equal(JSON.parse(await readFile('artifacts/project-test.json','utf8')).awards.length,14);
  const srtDL=page.waitForEvent('download');await page.locator('#save-srt').click();await (await srtDL).saveAs('artifacts/subtitles-test.srt');assert.match(await readFile('artifacts/subtitles-test.srt','utf8'),/Qwen/);
  await page.screenshot({path:'artifacts/workbench.png',fullPage:false});
